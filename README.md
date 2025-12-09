@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# StreamCalc - Streaming Royalty Calculator
+
+A web-based streaming royalty calculator that helps independent artists understand their potential earnings from platforms like Spotify, Apple Music, YouTube Music, and more.
+
+## Features
+
+- **Real-time calculations** - Instant updates as you adjust inputs
+- **Multiple platforms** - Compare rates across Spotify, Apple Music, YouTube Music, Amazon Music, Tidal, and Deezer
+- **Location-based estimates** - See how audience geography affects earnings
+- **Deal type support** - Calculate for self-released, indie label, or traditional label deals
+- **Educational content** - Learn why streaming royalties vary and how the system works
+- **Mobile responsive** - Works great on any device
+
+## Tech Stack
+
+- **Framework:** Next.js 14 (App Router)
+- **Styling:** Tailwind CSS
+- **UI Components:** shadcn/ui + Radix UI
+- **Animations:** Framer Motion
+- **Charts:** Recharts
+- **Language:** TypeScript
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+streamcalc/
+├── app/                    # Next.js App Router pages
+│   ├── page.tsx           # Home page with calculator
+│   ├── about/             # About page
+│   └── layout.tsx         # Root layout
+├── components/
+│   ├── calculator/        # Calculator components
+│   ├── education/         # Educational section components
+│   ├── layout/            # Header, footer
+│   └── ui/                # shadcn/ui components
+├── data/                  # Platform rates, constants
+├── hooks/                 # Custom React hooks
+└── lib/                   # Utility functions, calculations
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deployment
 
-## Learn More
+This project is configured for static export and can be deployed to any static hosting platform (Vercel, Netlify, GitHub Pages, etc.).
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+# Output is in /out folder
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Manuel Flores**
+Artist Relations professional with 6+ years in business development.
 
-## Deploy on Vercel
+- Email: manuelfa92@gmail.com
+- LinkedIn: [linkedin.com/in/manuel-flores-90653060](https://www.linkedin.com/in/manuel-flores-90653060/)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
