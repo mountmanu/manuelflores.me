@@ -8,7 +8,7 @@ export function Footer() {
           {DISCLAIMER_TEXT}
         </p>
         <p className="text-xs text-muted-foreground mt-4">
-          © {new Date().getFullYear()} StreamCalc. Built with care for independent artists.
+          © {new Date().getFullYear()} Manuel Flores. Built with care for independent artists.
         </p>
       </div>
     </footer>

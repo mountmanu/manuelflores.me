@@ -5,7 +5,7 @@ export function Header() {
     <header className="border-b border-border">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
         <Link href="/" className="text-xl font-bold text-primary">
-          StreamCalc
+          Manuel Flores
         </Link>
         <nav>
           <Link
